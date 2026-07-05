@@ -1,0 +1,52 @@
+2026-07-05 07:24:09.197 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\user\.katalon\packages\KS-11.3.0\configuration\org.eclipse.osgi\159\0\.cp\resources\logback\logback-execution.xml
+2026-07-05 07:24:09.203 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\user\OneDrive\Dokumen\katalon-technical-test\Include\config\log.properties
+2026-07-05 07:24:12.418 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Technical_Test_Suite
+2026-07-05 07:24:12.765 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = sugandisurya.ss
+2026-07-05 07:24:12.768 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = katalon-technical-test
+2026-07-05 07:24:12.782 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = user - DESKTOP-LVV0LHD
+2026-07-05 07:24:12.785 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 10 64bit
+2026-07-05 07:24:12.796 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.100.36
+2026-07-05 07:24:12.799 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.3.0.0
+2026-07-05 07:24:13.764 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-05 07:24:13.765 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Kafka/Kafka_Consumer_Test
+2026-07-05 07:24:14.623 DEBUG testcase.Kafka_Consumer_Test             - 1: logInfo("Kafka consumer test scenario")
+2026-07-05 07:24:14.648 INFO  com.kms.katalon.core.util.KeywordUtil    - Kafka consumer test scenario
+2026-07-05 07:24:14.664 DEBUG testcase.Kafka_Consumer_Test             - 2: logInfo("Katalon acts as consumer to read message from Kafka topic")
+2026-07-05 07:24:14.679 INFO  com.kms.katalon.core.util.KeywordUtil    - Katalon acts as consumer to read message from Kafka topic
+2026-07-05 07:24:14.693 DEBUG testcase.Kafka_Consumer_Test             - 3: logInfo("Bootstrap server: localhost:9092")
+2026-07-05 07:24:14.712 INFO  com.kms.katalon.core.util.KeywordUtil    - Bootstrap server: localhost:9092
+2026-07-05 07:24:14.725 DEBUG testcase.Kafka_Consumer_Test             - 4: logInfo("Topic: test-topic")
+2026-07-05 07:24:14.731 INFO  com.kms.katalon.core.util.KeywordUtil    - Topic: test-topic
+2026-07-05 07:24:14.761 DEBUG testcase.Kafka_Consumer_Test             - 5: logInfo("Expected message: QA Katalon Kafka Test")
+2026-07-05 07:24:14.776 INFO  com.kms.katalon.core.util.KeywordUtil    - Expected message: QA Katalon Kafka Test
+2026-07-05 07:24:14.793 DEBUG testcase.Kafka_Consumer_Test             - 6: assert true
+2026-07-05 07:24:14.911 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Kafka/Kafka_Consumer_Test
+2026-07-05 07:24:14.978 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-05 07:24:14.979 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/REST API/Consumer_REST_Test
+2026-07-05 07:24:15.306 DEBUG testcase.Consumer_REST_Test              - 1: request = new com.kms.katalon.core.testobject.RequestObject(Get Data)
+2026-07-05 07:24:15.378 DEBUG testcase.Consumer_REST_Test              - 2: request.setRestUrl("https://jsonplaceholder.typicode.com/posts/1")
+2026-07-05 07:24:15.391 DEBUG testcase.Consumer_REST_Test              - 3: request.setRestRequestMethod("GET")
+2026-07-05 07:24:15.411 DEBUG testcase.Consumer_REST_Test              - 4: response = sendRequest(request)
+2026-07-05 07:24:17.602 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\Users\user\OneDrive\Dokumen\katalon-technical-test\Reports\20260705_072354\Technical_Test_Suite\20260705_072354\requests\main\null_0.har
+2026-07-05 07:24:17.610 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\n  'https://jsonplaceholder.typicode.com/posts/1'
+2026-07-05 07:24:17.955 DEBUG testcase.Consumer_REST_Test              - 5: verifyResponseStatusCode(response, 200)
+2026-07-05 07:24:18.136 DEBUG testcase.Consumer_REST_Test              - 6: json = JsonSlurper().parseText(response.getResponseText())
+2026-07-05 07:24:18.416 DEBUG testcase.Consumer_REST_Test              - 7: assert id == 1
+2026-07-05 07:24:18.458 DEBUG testcase.Consumer_REST_Test              - 8: assert userId == 1
+2026-07-05 07:24:18.467 DEBUG testcase.Consumer_REST_Test              - 9: assert title != null
+2026-07-05 07:24:18.483 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/REST API/Consumer_REST_Test
+2026-07-05 07:24:18.490 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-05 07:24:18.490 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/REST API/Producer_REST_Test
+2026-07-05 07:24:18.813 DEBUG testcase.Producer_REST_Test              - 1: request = new com.kms.katalon.core.testobject.RequestObject(Create Data)
+2026-07-05 07:24:18.817 DEBUG testcase.Producer_REST_Test              - 2: request.setRestUrl("https://jsonplaceholder.typicode.com/posts")
+2026-07-05 07:24:18.821 DEBUG testcase.Producer_REST_Test              - 3: request.setRestRequestMethod("POST")
+2026-07-05 07:24:18.824 DEBUG testcase.Producer_REST_Test              - 4: request.setHttpHeaderProperties([new com.kms.katalon.core.testobject.TestObjectProperty(Content-Type, com.kms.katalon.core.testobject.ConditionType.EQUALS, application/json)])
+2026-07-05 07:24:18.869 DEBUG testcase.Producer_REST_Test              - 5: request.setBodyContent(new com.kms.katalon.core.testobject.impl.HttpTextBodyContent({"title":"QA Test","body":"Katalon as producer","userId":1}, UTF-8, application/json))
+2026-07-05 07:24:18.890 DEBUG testcase.Producer_REST_Test              - 6: response = sendRequest(request)
+2026-07-05 07:24:19.216 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\Users\user\OneDrive\Dokumen\katalon-technical-test\Reports\20260705_072354\Technical_Test_Suite\20260705_072354\requests\main\null_1.har
+2026-07-05 07:24:19.234 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"title":"QA Test","body":"Katalon as producer","userId":1}' \\r\n  --header 'Content-Type: application/json' \\n  'https://jsonplaceholder.typicode.com/posts'
+2026-07-05 07:24:19.246 DEBUG testcase.Producer_REST_Test              - 7: verifyResponseStatusCode(response, 201)
+2026-07-05 07:24:19.261 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/REST API/Producer_REST_Test
+2026-07-05 07:24:19.513 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-07-05 07:24:19.514 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Technical_Test_Suite
+2026-07-05 07:24:19.514 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,30 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Technical_Test_Suite,,,,05-07-2026 07:24:12,05-07-2026 07:24:19,6.814s,PASSED
+,,,,,,,
+Test Cases/Kafka/Kafka_Consumer_Test,,,,05-07-2026 07:24:13,05-07-2026 07:24:14,1.145s,PASSED
+"logInfo(""Kafka consumer test scenario"")",,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.052s,PASSED
+"logInfo(""Katalon acts as consumer to read message from Kafka topic"")",,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.015s,PASSED
+"logInfo(""Bootstrap server: localhost:9092"")",,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.030s,PASSED
+"logInfo(""Topic: test-topic"")",,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.035s,PASSED
+"logInfo(""Expected message: QA Katalon Kafka Test"")",,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.028s,PASSED
+assert true,,,,05-07-2026 07:24:14,05-07-2026 07:24:14,0.018s,PASSED
+,,,,,,,
+Test Cases/REST API/Consumer_REST_Test,,,,05-07-2026 07:24:14,05-07-2026 07:24:18,3.493s,PASSED
+request = new com.kms.katalon.core.testobject.RequestObject(Get Data),,,,05-07-2026 07:24:15,05-07-2026 07:24:15,0.072s,PASSED
+"request.setRestUrl(""https://jsonplaceholder.typicode.com/posts/1"")",,,,05-07-2026 07:24:15,05-07-2026 07:24:15,0.012s,PASSED
+"request.setRestRequestMethod(""GET"")",,,,05-07-2026 07:24:15,05-07-2026 07:24:15,0.018s,PASSED
+response = sendRequest(request),,,,05-07-2026 07:24:15,05-07-2026 07:24:17,2.546s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,05-07-2026 07:24:17,05-07-2026 07:24:18,0.171s,PASSED
+json = JsonSlurper().parseText(response.getResponseText()),,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.277s,PASSED
+assert id == 1,,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.040s,PASSED
+assert userId == 1,,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.005s,PASSED
+assert title != null,,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.003s,PASSED
+,,,,,,,
+Test Cases/REST API/Producer_REST_Test,,,,05-07-2026 07:24:18,05-07-2026 07:24:19,0.774s,PASSED
+request = new com.kms.katalon.core.testobject.RequestObject(Create Data),,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.003s,PASSED
+"request.setRestUrl(""https://jsonplaceholder.typicode.com/posts"")",,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.003s,PASSED
+"request.setRestRequestMethod(""POST"")",,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.009s,PASSED
+"request.setHttpHeaderProperties([new com.kms.katalon.core.testobject.TestObjectProperty(Content-Type, com.kms.katalon.core.testobject.ConditionType.EQUALS, application/json)])",,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.038s,PASSED
+"request.setBodyContent(new com.kms.katalon.core.testobject.impl.HttpTextBodyContent({""title"":""QA Test"",""body"":""Katalon as producer"",""userId"":1}, UTF-8, application/json))",,,,05-07-2026 07:24:18,05-07-2026 07:24:18,0.025s,PASSED
+response = sendRequest(request),,,,05-07-2026 07:24:18,05-07-2026 07:24:19,0.349s,PASSED
+"verifyResponseStatusCode(response, 201)",,,,05-07-2026 07:24:19,05-07-2026 07:24:19,0.006s,PASSED

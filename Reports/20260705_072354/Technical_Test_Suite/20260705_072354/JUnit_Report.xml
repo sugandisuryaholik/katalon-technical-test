@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Technical_Test_Suite" time="6.563" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="Technical_Test_Suite" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0" time="6.563" timestamp="2026-07-05T00:24:12.701Z" hostname="user - DESKTOP-LVV0LHD" id="Test Suites/Technical_Test_Suite" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\user\\OneDrive\\Dokumen\\katalon-technical-test\\Reports\\20260705_072354\\Technical_Test_Suite\\20260705_072354"/>
+         <property name="logFiles" value="C:\\Users\\user\\OneDrive\\Dokumen\\katalon-technical-test\\Reports\\20260705_072354\\Technical_Test_Suite\\20260705_072354\\console0.log, C:\\Users\\user\\OneDrive\\Dokumen\\katalon-technical-test\\Reports\\20260705_072354\\Technical_Test_Suite\\20260705_072354\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="user - DESKTOP-LVV0LHD"/>
+         <property name="os" value="Windows 10 64bit"/>
+         <property name="katalonVersion" value="11.3.0.0"/>
+         <property name="userFullName" value="sugandisurya.ss"/>
+         <property name="hostAddress" value="192.168.100.36"/>
+         <property name="projectName" value="katalon-technical-test"/>
+      </properties>
+      <testcase name="Test Cases/Kafka/Kafka_Consumer_Test" time="1.145" classname="Test Cases/Kafka/Kafka_Consumer_Test" status="PASSED">
+         <system-out><![CDATA[05-07-2026T07:24:13 - [TEST_CASE][PASSED] - Test Cases/Kafka/Kafka_Consumer_Test: Test Cases/Kafka/Kafka_Consumer_Test
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - logInfo("Kafka consumer test scenario"): Kafka consumer test scenario
+
+05-07-2026T07:24:14 - [MESSAGE][INFO] - Kafka consumer test scenario
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - logInfo("Katalon acts as consumer to read message from Kafka topic"): Katalon acts as consumer to read message from Kafka topic
+
+05-07-2026T07:24:14 - [MESSAGE][INFO] - Katalon acts as consumer to read message from Kafka topic
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - logInfo("Bootstrap server: localhost:9092"): Bootstrap server: localhost:9092
+
+05-07-2026T07:24:14 - [MESSAGE][INFO] - Bootstrap server: localhost:9092
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - logInfo("Topic: test-topic"): Topic: test-topic
+
+05-07-2026T07:24:14 - [MESSAGE][INFO] - Topic: test-topic
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - logInfo("Expected message: QA Katalon Kafka Test"): Expected message: QA Katalon Kafka Test
+
+05-07-2026T07:24:14 - [MESSAGE][INFO] - Expected message: QA Katalon Kafka Test
+
+05-07-2026T07:24:14 - [TEST_STEP][PASSED] - assert true: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/REST API/Consumer_REST_Test" time="3.493" classname="Test Cases/REST API/Consumer_REST_Test" status="PASSED">
+         <system-out><![CDATA[05-07-2026T07:24:14 - [TEST_CASE][PASSED] - Test Cases/REST API/Consumer_REST_Test: Test Cases/REST API/Consumer_REST_Test
+
+05-07-2026T07:24:15 - [TEST_STEP][PASSED] - request = new com.kms.katalon.core.testobject.RequestObject(Get Data): null
+
+05-07-2026T07:24:15 - [TEST_STEP][PASSED] - request.setRestUrl("https://jsonplaceholder.typicode.com/posts/1"): null
+
+05-07-2026T07:24:15 - [TEST_STEP][PASSED] - request.setRestRequestMethod("GET"): null
+
+05-07-2026T07:24:15 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+05-07-2026T07:24:17 - [MESSAGE][INFO] - HAR: C:\Users\user\OneDrive\Dokumen\katalon-technical-test\Reports\20260705_072354\Technical_Test_Suite\20260705_072354\requests\main\null_0.har
+
+05-07-2026T07:24:17 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  'https://jsonplaceholder.typicode.com/posts/1'
+
+05-07-2026T07:24:17 - [MESSAGE][PASSED] - Send request successfully
+
+05-07-2026T07:24:17 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 200): Verify response status code successfully
+
+05-07-2026T07:24:18 - [MESSAGE][PASSED] - Verify response status code successfully
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - json = JsonSlurper().parseText(response.getResponseText()): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - assert id == 1: null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - assert userId == 1: null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - assert title != null: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/REST API/Producer_REST_Test" time="0.774" classname="Test Cases/REST API/Producer_REST_Test" status="PASSED">
+         <system-out><![CDATA[05-07-2026T07:24:18 - [TEST_CASE][PASSED] - Test Cases/REST API/Producer_REST_Test: Test Cases/REST API/Producer_REST_Test
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - request = new com.kms.katalon.core.testobject.RequestObject(Create Data): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - request.setRestUrl("https://jsonplaceholder.typicode.com/posts"): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - request.setRestRequestMethod("POST"): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - request.setHttpHeaderProperties([new com.kms.katalon.core.testobject.TestObjectProperty(Content-Type, com.kms.katalon.core.testobject.ConditionType.EQUALS, application/json)]): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - request.setBodyContent(new com.kms.katalon.core.testobject.impl.HttpTextBodyContent({"title":"QA Test","body":"Katalon as producer","userId":1}, UTF-8, application/json)): null
+
+05-07-2026T07:24:18 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+05-07-2026T07:24:19 - [MESSAGE][INFO] - HAR: C:\Users\user\OneDrive\Dokumen\katalon-technical-test\Reports\20260705_072354\Technical_Test_Suite\20260705_072354\requests\main\null_1.har
+
+05-07-2026T07:24:19 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"title":"QA Test","body":"Katalon as producer","userId":1}' \
+  --header 'Content-Type: application/json' \
+  'https://jsonplaceholder.typicode.com/posts'
+
+05-07-2026T07:24:19 - [MESSAGE][PASSED] - Send request successfully
+
+05-07-2026T07:24:19 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 201): Verify response status code successfully
+
+05-07-2026T07:24:19 - [MESSAGE][PASSED] - Verify response status code successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[05-07-2026T07:24:12 - [TEST_SUITE][PASSED] - Technical_Test_Suite: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
